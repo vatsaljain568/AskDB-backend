@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+langchain
+langchain-openai
+langgraph
+langgraph-checkpoint-sqlite
+duckdb
+pandas
